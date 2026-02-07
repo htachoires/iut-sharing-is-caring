@@ -2,7 +2,8 @@
 
 ## Instructions
 
-Your goal is to make all tests pass by finding the correct paths through the state machine.
+Your goal is to make all tests pass by finding the correct paths through the
+state machine.
 
 Replace all `"????"` placeholders with the correct status codes.
 
@@ -21,17 +22,19 @@ dotnet test tests/sharing-is-caring.Exercises
 
 ### Exercises
 
-| # | Name | Difficulty | Description |
-|---|------|------------|-------------|
-| 1 | Happy Path | ⭐ Easy | Find the shortest route to DL10 |
-| 2 | Lost & Found | ⭐⭐ Medium | Shipment gets lost (LO11), found (FD14), then delivered |
-| 3 | Long Way | ⭐⭐⭐ Hard | Visit at least 8 different states before DL10 |
+| # | Name         | Difficulty | Description                                             |
+|---|--------------|------------|---------------------------------------------------------|
+| 1 | Happy Path   | ⭐ Easy     | Find the shortest route to DL10                         |
+| 2 | Lost & Found | ⭐⭐ Medium  | Shipment gets lost (LO11), found (FD14), then delivered |
+| 3 | Long Way     | ⭐⭐⭐ Hard   | Visit at least 8 different states before DL10           |
 
 ### Tips
 
 - **Terminal states** - DL10 (Delivered) and RF12 (Refunded) are final states
-- **Invalid transitions return false** - If `M()` returns false, the transition is not allowed
-- **Try different combinations** - Use trial and error to discover valid transitions
+- **Invalid transitions return false** - If `M()` returns false, the transition
+  is not allowed
+- **Try different combinations** - Use trial and error to discover valid
+  transitions
 
 Good luck!
 
