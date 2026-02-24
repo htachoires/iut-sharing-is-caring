@@ -16,8 +16,7 @@ CR01, VL02, RJ03, AP04, PK05, HD06, CA07, IT08, OD09, DL10, LO11, RF12, RT13, FD
 ### How to Run Tests
 
 ```bash
-cd sharing-is-caring
-dotnet test tests/sharing-is-caring.Exercises
+dotnet test exercices/SharingIsCaring.Exercices.csproj
 ```
 
 ### Exercises
